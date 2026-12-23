@@ -4,7 +4,7 @@ pipeline {
 
     environment {
         REGISTRY = "localhost:5001"
-        IMAGE = "student-demp-app"
+        IMAGE = "registry"
     }
 
     stages {
