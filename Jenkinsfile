@@ -4,9 +4,7 @@ pipeline {
 
     environment {
         REGISTRY = "localhost:5001"
-        IMAGE = "student-demo-app"
-        "C:\Users\STUDENT\AppData\Local\Programs\DockerDesktop\resources\bin\docker"
-        "C:\Users\STUDENT\AppData\Local\Microsoft\WindowsApps\python.exe"
+        IMAGE = "registry"
     }
 
     stages {
