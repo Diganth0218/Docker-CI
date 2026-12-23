@@ -8,3 +8,5 @@ def home():
     return f"Hello Students! Build: {os.getenv('APP_VERSION', 'v1.0')}"
 
 app.run(host="0.0.0.0", port=5000)
+
+
