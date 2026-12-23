@@ -5,6 +5,7 @@ pipeline {
     environment {
         REGISTRY = "localhost:5001"
         IMAGE = "student-demo-app"
+        C:\ProgramData\Jenkins\.jenkins\workspace\test2>python
     }
 
     stages {
